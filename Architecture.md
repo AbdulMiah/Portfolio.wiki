@@ -8,4 +8,4 @@
 
 ## v3 - Static React App (AWS CloudFront/S3)
 
-![image](https://github.com/AbdulMiah/Portfolio/assets/51327213/3a9f7dfb-5091-4dba-bfff-c838d8d4a20f)
+![image](https://github.com/AbdulMiah/Portfolio/assets/51327213/825b3a15-79cb-49ff-b20a-491d88801bf1)
