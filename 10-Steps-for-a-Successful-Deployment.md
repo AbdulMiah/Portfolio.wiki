@@ -1,6 +1,6 @@
 1. Ensure all tasks are complete
 2. Update Changelog
-3. Update version number for backup Docker image in `deploy.yml`
+3. Update version number for backup Docker image in `deploy.yml` and in `package.json`
 4. Locally build (`npm run serve`) and test - ensure no errors and successful compilation
 5. Locally run docker image (`docker-compose up`) and test - ensure no errors and successful compilation
 6. Create a PR and carry out self code-review
